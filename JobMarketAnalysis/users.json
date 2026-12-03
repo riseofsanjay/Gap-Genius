@@ -1,0 +1,270 @@
+{
+  "sanjay.2k4.ravindran@gmail.com": {
+    "name": "Sanjay",
+    "email": "sanjay.2k4.ravindran@gmail.com",
+    "password_hash": "6c11acdb52285d5975f934910876536ec8e6394c7e9777d1d8524550e584b4b0",
+    "current_role": "Studying ",
+    "target_role": "Data Scientist",
+    "experience": "Student / Fresher",
+    "history": [
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "AI Researcher",
+        "match_pct": 35,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 69,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "NLP Researcher",
+        "match_pct": 21,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 69,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 38,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "AI Researcher",
+        "match_pct": 35,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "DHIVYA G_Doc (13).pdf",
+        "target_role": "DevOps Engineer",
+        "match_pct": 0,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 61,
+        "date": "19 Apr 2026"
+      },
+      {
+        "filename": "IBM_CV.pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 69,
+        "date": "04 May 2026"
+      },
+      {
+        "filename": "IBM_CV.pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 69,
+        "date": "07 May 2026"
+      }
+    ]
+  },
+  "ajay19062008@gmail.com": {
+    "name": "Ajay Ravindran",
+    "email": "ajay19062008@gmail.com",
+    "password_hash": "",
+    "picture": "https://lh3.googleusercontent.com/a/ACg8ocKjfo0FtOf5OgGC85krXRnnEgUo8GnBA-RFMvUWKgHOQk3trIk=s96-c",
+    "current_role": "B,Com General",
+    "target_role": "Graphic Designer",
+    "field": "Arts & Design",
+    "experience": "Student / Fresher",
+    "history": [],
+    "auth_provider": "google",
+    "needs_profile": false
+  },
+  "sanjayvenkat626@gmail.com": {
+    "name": "Sanjay Venkat",
+    "email": "sanjayvenkat626@gmail.com",
+    "password_hash": "",
+    "picture": "https://lh3.googleusercontent.com/a/ACg8ocIwoTQ0hNXLu4gQz1TQv6F9rkGuVfvyv2oT6s8SSvuiXLdkrOzD=s96-c",
+    "current_role": "B.tech Computer Science AIML",
+    "target_role": "Data Analyst",
+    "field": "Computer Science & Technology",
+    "experience": "Student / Fresher",
+    "history": [
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 0,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 0,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 0,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 0,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 0,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "Sanjay_Intellipaat_Resume.pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 15,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "Sanjay_Intellipaat_Resume.pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 15,
+        "date": "09 Apr 2026"
+      },
+      {
+        "filename": "Sanjay_Intellipaat_Resume.pdf",
+        "target_role": "Data Analyst",
+        "match_pct": 15,
+        "date": "09 Apr 2026"
+      }
+    ],
+    "auth_provider": "google",
+    "needs_profile": false
+  },
+  "123@gmail.com": {
+    "name": "sanjay",
+    "email": "123@gmail.com",
+    "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e",
+    "current_role": "B.tech CSE",
+    "target_role": "Graphic Designer",
+    "field": "Arts & Design",
+    "experience": "Student / Fresher",
+    "auth_provider": "email",
+    "history": [
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229 (1).pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "Data Scientist",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      }
+    ],
+    "needs_profile": false
+  },
+  "ankuya111@gmail.com": {
+    "name": "ANURAAG KUMAR",
+    "email": "ankuya111@gmail.com",
+    "password_hash": "",
+    "picture": "https://lh3.googleusercontent.com/a/ACg8ocILNkCS59rzKlKx1bNFcDkj16hVX2Kn4O9g5QLr00S344KRWf0=s96-c",
+    "current_role": "B.Tech AIML ",
+    "target_role": "ML Engineer",
+    "field": "Computer Science & Technology",
+    "experience": "0-1 years",
+    "history": [
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      },
+      {
+        "filename": "RA2211026020229.pdf",
+        "target_role": "ML Engineer",
+        "match_pct": 61,
+        "date": "10 Apr 2026"
+      }
+    ],
+    "auth_provider": "google",
+    "needs_profile": false
+  },
+  "jude123@gmail.com": {
+    "name": "jude",
+    "email": "jude123@gmail.com",
+    "password_hash": "9fb20c7c925f98b580475e8d4ec5a020d41db12ca6459afee6bb1dfdbae55a82",
+    "current_role": "B.Tech",
+    "target_role": "Data Analyst",
+    "field": "Computer Science & Technology",
+    "experience": "0-1 years",
+    "auth_provider": "email",
+    "history": [
+      {
+        "filename": "resume.docx",
+        "target_role": "Data Analyst",
+        "match_pct": 23,
+        "date": "13 Oct 2026"
+      },
+      {
+        "filename": "resume.docx",
+        "target_role": "Data Analyst",
+        "match_pct": 23,
+        "date": "13 Oct 2026"
+      }
+    ]
+  }
+}
